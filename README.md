@@ -1,5 +1,11 @@
 # Real-Time Heartbeat Anomaly Detection 🫀
 
+
+
+https://github.com/user-attachments/assets/eecb6fe8-c8e3-4bec-9f77-a7c2884d9025
+
+
+
 This project is a real-time system designed to simulate streaming ECG (Electrocardiogram) sensor data, process it through a deep learning Autoencoder model, and visually flag heartbeat anomalies as they happen.
 
 ##  Features
