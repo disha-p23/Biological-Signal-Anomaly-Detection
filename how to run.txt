@@ -1,0 +1,24 @@
+--- HEARTBEAT ANOMALY DETECTION PROJECT ---
+How to run the complete project from scratch:
+
+You will need 3 separate terminals (Anaconda Prompts) running at the same time:
+
+--- TERMINAL 1: Start the Backend Server ---
+1. Open Anaconda Prompt
+2. conda activate ecg_env
+3. cd Downloads\Proj-1
+4. uvicorn FastAPIserver1:app --reload
+
+--- TERMINAL 2: Start the Dashboard Website ---
+1. Open a new Anaconda Prompt
+2. cd Downloads\Proj-1\dashboard
+3. python -m http.server 8080
+4. Open your web browser and go to http://localhost:8080
+
+--- TERMINAL 3: Start the Patient Data Simulator ---
+1. Open a new Anaconda Prompt
+2. conda activate ecg_env
+3. cd Downloads\Proj-1
+4. python simulate_sensor.py
+
+(Once the 3rd terminal reads "Starting real-time stream...", check your browser to watch the live anomalies being drawn!)
